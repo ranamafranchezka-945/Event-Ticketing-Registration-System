@@ -746,7 +746,6 @@ button:focus-visible {
     text-align: left;
     white-space: nowrap;
 }
-<<<<<<< HEAD
 .attendee-table td { padding: 12px 14px; border-top: 1px solid var(--soft); vertical-align: middle; }
 .attendee-table tbody tr:hover { background: #fff8fb; }
 .attendee-table .num { text-align: right; white-space: nowrap; }
@@ -852,43 +851,4 @@ button:focus-visible {
 @media (max-width: 640px) {
     .admin-attendee-filters { grid-template-columns: 1fr; }
     .admin-kpi strong { font-size: 22px; }
-=======
-.attendee-table td { 
-    padding: 12px 14px; 
-    border-top: 1px solid var(--soft); 
-    vertical-align: middle; 
-}
-.attendee-table tbody tr:hover {
-    background: #fff8fb; 
-}
-.attendee-table .num { 
-    text-align: right; 
-    white-space: nowrap; 
-}
-.attendee-table td small { 
-    display: block; 
-    margin-top: 2px; }
-.attendee-table td .attendee-status { 
-    display: inline-block; 
-    margin-top: 4px; 
-}
-.attendee-table .code { 
-    font-family: ui-monospace, Consolas, monospace; 
-    font-size: 13px; 
-    color: var(--pink-dark); 
-}
-.who { 
-    display: flex; 
-    align-items: center; 
-    gap: 10px; 
-    font-weight: 600; 
-}
-.who img {
-    width: 36px;
-    height: 36px;
-    border: 2px solid var(--line);
-    border-radius: 50%;
-    object-fit: cover;
-    flex: none;
->>>>>>> origin/main
 }
